@@ -83,4 +83,4 @@ Estoy abierto a seguir aprendiendo, colaborar en proyectos y conectar con person
 
 ## Proyecto destacado
 
-[Probar DBA Journey](https://dba-journey-demo.boldblimp64.chatgpt.site/) · Demo interactiva con academia, laboratorio SQL y analíticas de ejemplo.
+[Probar DBA Journey](https://jomijoestar.github.io/dba-journey-demo/) · Demo interactiva con academia, laboratorio SQL y analíticas de ejemplo.
