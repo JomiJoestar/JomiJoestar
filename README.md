@@ -80,3 +80,7 @@ Estoy abierto a seguir aprendiendo, colaborar en proyectos y conectar con person
 - 📧 Email: yomairapardopajaro@gmail.com
 - 💼 LinkedIn: www.linkedin.com/in/yomaira-pardo-223b3028b
 - 🐙 GitHub: https://github.com/JomiJoestar
+
+## Proyecto destacado
+
+[Probar DBA Journey](https://dba-journey-demo.boldblimp64.chatgpt.site/) · Demo interactiva con academia, laboratorio SQL y analíticas de ejemplo.
