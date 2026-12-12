@@ -1,5 +1,9 @@
 
 <div align="center">
+  <img src="./BANNER_GIT.PNG" alt="Jomi - Database Administrator in Training" width="100%" />
+</div>
+
+<div align="center">
 
 # Yomaira Pardo
 
