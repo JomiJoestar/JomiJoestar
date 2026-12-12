@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# Yomaira Pardo
+# Jomi Joestar
 
 ### Aspiring Database Administrator | Systems Engineering Student
 
